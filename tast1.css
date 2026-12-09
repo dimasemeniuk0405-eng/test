@@ -1,0 +1,140 @@
+:root {
+  --color-bg: #0f172a;
+  --color-surface: #1e293b;
+  --color-border: #334155;
+  --color-text: #f8fafc;
+  --color-muted: #94a3b8;
+  --color-accent: #2563eb;
+
+  --container-width: 1200px;
+  --sidebar-width: 220px;
+  --gap: 24px;
+  --radius: 12px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: var(--color-bg);
+  color: var(--color-text);
+}
+
+h1,
+h2,
+h3,
+p,
+ul {
+  margin: 0;
+}
+
+ul {
+  padding: 0;
+  list-style: none;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  font: inherit;
+  cursor: pointer;
+}
+
+.header,
+.footer {
+  background-color: var(--color-surface);
+  padding-block: 24px;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.navigation a:hover {
+  color: #60a5fa;
+}
+
+.sidebar,
+.card {
+  padding: 16px;
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  overflow-wrap: anywhere;
+}
+
+.categories li {
+  padding: 12px;
+  margin-top: 8px;
+  background-color: var(--color-border);
+  border-radius: 6px;
+}
+
+.hero {
+  min-height: 180px;
+  padding: 24px;
+  background-color: var(--color-accent);
+  border-radius: var(--radius);
+}
+
+.hero p {
+  margin-top: 12px;
+}
+
+.articles > h2 {
+  margin-bottom: 16px;
+}
+
+.card-cover {
+  display: grid;
+  place-items: center;
+  min-height: 100px;
+  border-radius: 8px;
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.cover-css {
+  background-color: #1e40af;
+}
+
+.cover-js {
+  background-color: #854d0e;
+}
+
+.cover-html {
+  background-color: #9a3412;
+}
+
+.card p {
+  color: var(--color-muted);
+  line-height: 1.5;
+}
+
+.card button {
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  background-color: var(--color-accent);
+  color: var(--color-text);
+}
+
+.footer {
+  color: var(--color-muted);
+  text-align: center;
+}
+
+.container {
+  width: 100%;
+  max-width: var(--container-width);
+  border: 5px solid red;
+  margin-inline: auto;
+  padding-inline: 20px;
+}

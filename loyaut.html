@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TechNews</title>
+    <link rel="stylesheet" href="./tast1.css" />
+  </head>
+  <body>
+    <header class="header">
+      <div class="container header-inner">
+        <a class="logo" href="#">TechNews.</a>
+
+        <nav class="navigation">
+          <a href="#hero">Головна</a>
+          <a href="#articles">Статті</a>
+          <a href="#categories">Категорії</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <div class="container main-layout">
+        <aside class="sidebar" id="categories">
+          <h2>Категорії</h2>
+
+          <ul class="categories">
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>JavaScript</li>
+            <li>React</li>
+            <li>Web Design</li>
+          </ul>
+        </aside>
+
+        <section class="hero" id="hero">
+          <h1>Майбутнє веброзробки</h1>
+          <p>Вивчаємо сучасні технології разом.</p>
+        </section>
+
+        <section class="articles" id="articles">
+          <h2>Останні статті</h2>
+
+          <div class="cards-grid">
+            <article class="card">
+              <div class="card-cover cover-css">CSS</div>
+              <h3>CSS Grid</h3>
+              <p>Створюємо складні адаптивні лейаути.</p>
+              <button type="button">Читати далі</button>
+            </article>
+
+            <article class="card">
+              <div class="card-cover cover-js">JS</div>
+              <h3>Сучасний JavaScript та його можливості</h3>
+              <p>
+                Вивчаємо асинхронність, роботу з API, обробку даних та створення
+                інтерактивних вебзастосунків.
+              </p>
+              <button type="button">Читати далі</button>
+            </article>
+
+            <article class="card">
+              <div class="card-cover cover-html">HTML</div>
+              <h3>HTML5</h3>
+              <p>Основи семантичної верстки.</p>
+              <button type="button">Читати далі</button>
+            </article>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        <p>© 2026 TechNews</p>
+      </div>
+    </footer>
+  </body>
+</html>
